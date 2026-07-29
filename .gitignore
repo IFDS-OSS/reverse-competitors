@@ -1,0 +1,16 @@
+# Never publish captured target data — screenshots/graphs carry app identifiers,
+# account/merchant data, and transaction data (skill safety rule 3).
+run/
+report/
+*.png
+*.apk
+*.xml
+
+# crawl runtime state
+.stepwalk_run
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
